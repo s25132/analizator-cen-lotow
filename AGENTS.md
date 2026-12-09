@@ -10,3 +10,5 @@
 - Przy audycie raportu zastosuj procedurę z `.agents/skills/audit-price-history/SKILL.md`.
 - Przy audycie kodu Python zastosuj procedurę z `.agents/skills/audit-python-code/SKILL.md`.
 - Przy każdej zmianie kodu zastosuj procedurę z `.agents/skills/audit-python-code/SKILL.md`.
+- Przy diagnozowaniu problemów z uruchomieniem analizatora, zależnościami, OAuth, odczytem arkusza lub generowaniem raportu zastosuj procedurę z `.agents/skills/diagnose-analyzer/SKILL.md`.
+- Przy przygotowaniu projektu do publikacji lub aktualizacji na GitHub zastosuj procedurę z `.agents/skills/prepare-github-release/SKILL.md`. Publikuj zmiany tylko wtedy, gdy obejmuje to polecenie użytkownika.
